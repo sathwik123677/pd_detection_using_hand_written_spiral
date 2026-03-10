@@ -1,2 +1,12 @@
-# pd_detection_using_hand_written_spiral
-Parkinson’s disease detection from spiral drawing images using MobileNetV2 deep feature extraction combined with multiple machine learning classifiers and automated performance comparison.
+# Parkinson's Detection from Spiral Drawings
+
+- Uses MobileNetV2 features + classical ML classifiers.
+- Dataset folder structure:
+  - `Dataset/Healthy/...`
+  - `Dataset/Parkinson/...`
+- Run:
+
+```bash
+conda activate parkinsons-ml
+cd parkinsons
+python main.py
